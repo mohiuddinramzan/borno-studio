@@ -1,0 +1,11 @@
+node_modules/
+dist/
+android/
+ios/
+apk-output/
+public/ffmpeg/
+.DS_Store
+*.log
+coverage/
+playwright-report/
+test-results/
