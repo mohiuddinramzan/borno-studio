@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.3.0 — Android App (Capacitor + GitHub Actions APK Build)
+
+- **Capacitor Android Integration (`capacitor.config.json`, `package.json`)**: Added `@capacitor/core`, `@capacitor/cli`, and `@capacitor/android` (`^6.2.0`) with HTTPS Android WebView scheme (`com.bornostudio.app`) and helper scripts (`cap:sync`, `android:prepare`).
+- **Automated GitHub Actions APK Pipeline (`.github/workflows/android.yml`)**: Automatically installs dependencies, bundles offline FFmpeg.wasm (`npm run setup:ffmpeg`), runs unit tests, builds `dist/`, initializes Capacitor Android, enables `android:largeHeap="true"` and media storage permissions, installs Borno Studio launcher icons, and outputs a downloadable `BornoStudio-debug.apk` artifact on every push or manual workflow run.
+- **PWA Manifest & App Icons (`public/manifest.webmanifest`, `public/icons/icon-192.png`, `public/icons/icon-512.png`, `index.html`)**: Added standalone mobile web app manifest, `viewport-fit=cover`, and high-resolution Borno Studio launcher icons.
+
+---
+
 ## v1.2.1 — Mobile Viewport & Quick Font Access Fix
 
 - **Fixed Mobile Bottom Navigation Cut-Off (`src/App.tsx`, `src/styles/index.css`)**: Replaced `h-screen` (`100vh`) with `h-full` backed by `100dvh` so the mobile bottom tab bar (`মিডিয়া`, `সাবটাইটেল`, `ফন্ট`, `প্রিসেট`, `প্রজেক্ট`, `ইনস্পেক্টর`) is no longer clipped below Android browser toolbars (Brave/Chrome).
