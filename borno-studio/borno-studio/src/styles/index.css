@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --studio-bg: #f4f5f8;
+  --studio-panel: #ffffff;
+  --studio-elevated: #eceef3;
+  --studio-border: #d8dce6;
+  --studio-text: #111827;
+  --studio-muted: #5b6474;
+}
+
+.dark {
+  --studio-bg: #0b0d12;
+  --studio-panel: #12151e;
+  --studio-elevated: #1a1f2c;
+  --studio-border: #272d3d;
+  --studio-text: #f3f4f6;
+  --studio-muted: #94a3b8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  height: 100dvh;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: 'Noto Sans Bengali', 'Hind Siliguri', 'Kalpurush', 'SolaimanLipi', system-ui, -apple-system, sans-serif;
+}
+
+/* Custom sleek scrollbars for video editor panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.45);
+}
+
+/* Prevent accidental text selection while dragging timeline clips */
+.no-select {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Touch-friendly range inputs */
+input[type='range'] {
+  accent-color: #6366f1;
+}
