@@ -57,7 +57,7 @@ export const MediaPanel: React.FC = () => {
   const loadBundledSampleVideo = async () => {
     setBusy(true);
     try {
-      const res = await fetch('/samples/test-video.mp4');
+      const res = await fetch(import.meta.env.BASE_URL + 'samples/test-video.mp4');
       if (!res.ok) throw new Error('Sample video not found in /samples/test-video.mp4');
       const blob = await res.blob();
       const file = new File([blob], 'test-video.mp4', { type: 'video/mp4' });
